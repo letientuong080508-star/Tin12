@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>CV Học Sinh Lớp 12</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f2f2f2;
+        }
+
+        .cv-container {
+            width: 900px;
+            margin: 20px auto;
+            background: white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.15);
+        }
+
+        .header {
+            background: #f26522;
+            color: white;
+            padding: 30px;
+            display: flex;
+            align-items: center;
+            border-bottom-left-radius: 80px;
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 12px;
+            margin-right: 25px;
+            border: 4px solid white;
+            object-fit: cover;
+        }
+
+        .header-info h1 {
+            margin: 0;
+            font-size: 30px;
+            text-transform: uppercase;
+        }
+
+        .header-info p {
+            margin: 5px 0;
+            font-size: 15px;
+        }
+
+        .contact {
+            margin-left: auto;
+            text-align: right;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .main {
+            display: flex;
+        }
+
+        .left {
+            width: 35%;
+            background: #fafafa;
+            padding: 20px;
+            border-right: 2px solid #eee;
+        }
+
+        .right {
+            width: 65%;
+            padding: 20px;
+        }
+
+        h2 {
+            background: #f26522;
+            color: white;
+            padding: 8px 12px;
+            font-size: 15px;
+            margin-top: 20px;
+            text-transform: uppercase;
+        }
+
+        ul {
+            padding-left: 18px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        p {
+            line-height: 1.6;
+            margin: 8px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-container">
+
+    <div class="header">
+        <!-- ẢNH ĐẠI DIỆN -->
+        <img class="avatar" src="https://lh3.google.com/saves/AA8Ys24jLsGQuaS7IHxsEJfmNp_c4bL3c8WVOPf7U3DpfBs3v1IFJpS29z_zTmy2BUdkUL2JiFRrnYSom4_b5OwUJDUxZZh0Sm2RlEX3Z9h2y_fDZNM7rQuECvUeelRc2NqxYfTZiblWe1WQLKFvGeccCvHk8SqE=s1440-w1440-h1440-n-k?authuser=0&source=sh%2Fx%2Fsaves%2Fuv%2Fm1%2F4&kgs=c283d25694619067 " alt="Avatar">
+
+        <div class="header-info">
+            <h1>Lê Tiến Tướng</h1>
+            <p>Học sinh lớp 12 – THPT Tây Sơn</p>
+        </div>
+
+        <div class="contact">
+            📞 0384620653<br>
+            📧 tuongtienle2k8@email.com<br>
+            🎂 08/05/2008
+        </div>
+    </div>
+
+    <div class="main">
+
+        <div class="left">
+            <h2>Thông tin cá nhân</h2>
+            <p><b>Trường:</b> THPT Tây Sơn</p>
+            <p><b>Địa chỉ:</b> Xóm 1 thôn Thuận Truyền, Xã Bình Hiệp, Gia Lai</p>
+
+            <h2>Kỹ năng</h2>
+            <ul>
+                <li>Kỹ năng giao tiếp và thuyết trình</li>
+                <li>Làm việc nhóm tốt</li>
+                <li>Sử dụng Word, PowerPoint</li>
+                <li>Tự học và quản lý thời gian</li>
+                <li>Tiếng Anh giao tiếp cơ bản</li>
+            </ul>
+
+            <h2>Sở thích</h2>
+            <ul>
+                <li>Đọc truyện, xem Anime</li>
+                <li>Chơi thể thao, game điện tử</li>
+                <li>Đi dạo</li>
+            </ul>
+        </div>
+
+        <div class="right">
+            <h2>Mục tiêu học tập & định hướng</h2>
+            <p>
+                Là học sinh lớp 12, em mong muốn trau dồi thêm kỹ năng mềm và kiến thức thực tế để chuẩn bị cho môi trường đại học. 
+                Em định hướng theo đuổi ngành Công nghệ thông tin / Kinh doanh / Ngôn ngữ Anh và mong muốn được tham gia các hoạt động giúp phát triển tư duy, giao tiếp và làm việc nhóm.
+            </p>
+
+            <h2>Quá trình học tập</h2>
+            <p><b>Học sinh lớp 12 – Trường THPT Tây Sơn (2025–2026)</b></p>
+            <p>Học lực: Giỏi</p>
+            <p>Môn học yêu thích: Toán, Anh văn, Tin học, Vật lý</p>
+
+            <h2>Định hướng nghề nghiệp tương lai</h2>
+            <p>
+                Định hướng nghề nghiệp ngành <b>Tự động hóa (Automation)</b> tập trung vào thiết kế, vận hành và bảo trì các hệ thống thông minh, robot và dây chuyền sản xuất công nghiệp 4.0. 
+                Cơ hội việc làm cao với mức lương hấp dẫn tại các nhà máy, công ty FDI, logistics, nông nghiệp và AI. 
+                Các vị trí phổ biến gồm kỹ sư thiết kế, lập trình PLC, bảo trì hệ thống và tích hợp robot.
+            </p>
+
+            <h2>Hoạt động & Kinh nghiệm</h2>
+            <ul> 
+                <li>Tham gia tình nguyện Mùa hè xanh 2025</li>
+                <li>Hỗ trợ tổ chức sự kiện văn nghệ</li>
+                <li>Làm thêm bán thời gian dịp hè</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
